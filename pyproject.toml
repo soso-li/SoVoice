@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.26.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sovoice"
+version = "0.1.1"
+description = "Local-first video subtitle assistant with a Chrome/Edge extension and SoVoice backend."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "certifi>=2025.1.31",
+  "qrcode==8.2",
+  "idna==3.7",
+  "yt-dlp==2026.8.19",
+  "mlx-audio==0.4.5",
+  "onnxruntime==1.27.0",
+  "silero-vad==6.2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+]
+youtube = [
+  "yt-dlp[default,curl-cffi]==2026.8.19",
+]
+diarization = [
+  "sherpa-onnx",
+]
+cosyvoice3 = [
+  "mlx-audio==0.4.5",
+  "mlx-audio-plus @ git+https://github.com/DePasqualeOrg/mlx-audio-plus.git@4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+]
+[project.scripts]
+sovoice = "sovoice.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sovoice"]
+
+[tool.hatch.metadata]
+allow-direct-references = true

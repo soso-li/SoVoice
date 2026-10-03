@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "evidence_version": "sovoice-v1-beta-2026-07-15.1",
+  "generated_at": "redacted",
+  "issue": "public-example",
+  "required_capabilities": [
+    {
+      "id": "hub_fake_worker",
+      "status": "passed",
+      "kind": "automated",
+      "source": "tests/test_fake_api_flow.py"
+    },
+    {
+      "id": "real_platform_adapters",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_ytdlp.py",
+        "tests/test_bilibili_creator.py",
+        "tests/test_platform_captions.py",
+        "tests/test_rss_api.py",
+        "tests/test_watchlater.py"
+      ]
+    },
+    {
+      "id": "browser_journeys",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_media_workflow_api.py",
+        "tests/test_rss_api.py",
+        "tests/test_voice_studio.py",
+        "tests/validate-extension.mjs",
+        "tests/test-voice-studio-ui.mjs"
+      ]
+    },
+    {
+      "id": "http_cli_mcp",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_fake_api_flow.py",
+        "tests/test_cli_direct.py",
+        "tests/test_voice_studio.py"
+      ]
+    },
+    {
+      "id": "permission_negatives",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_access_control_api.py",
+        "tests/test_voice_profiles.py",
+        "tests/test_admin_diagnostics.py"
+      ]
+    },
+    {
+      "id": "cosyvoice_offline",
+      "status": "passed",
+      "kind": "real_hardware",
+      "source": "docs/evidence/cosyvoice3-m2-max-2026-07-13.json",
+      "source_sha256": "878b2d36a5fc07a45293b2dfac0d4febc2c2d908ed18e14cc10b23e5741eb889",
+      "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+      "runtime_version": "mlx-audio-plus==0.1.8"
+    },
+    {
+      "id": "qwen_voice_design",
+      "status": "passed",
+      "kind": "real_hardware",
+      "source": "docs/evidence/qwen-voice-design-m2-max-2026-07-14.json",
+      "source_sha256": "7ff45d647afb8d86382fd7be9432c8408e730cfdef660536494eae7975a3d224",
+      "model_revision": "f90d617701d9f7f4ca499291e0b57f2b3c2fd2ee",
+      "runtime_version": "mlx-audio==0.4.5"
+    },
+    {
+      "id": "longform_tts",
+      "status": "passed",
+      "kind": "real_hardware",
+      "source": "docs/evidence/longform-tts-m2-max-2026-07-14.json",
+      "source_sha256": "b51e1524c6636b5c26e25b5090a35250e005a2def3c14ddcf0cc26c25b0bfc19",
+      "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+      "runtime_version": "mlx-audio-plus==0.1.8"
+    }
+  ],
+  "conditional_realtime": {
+    "enabled": false,
+    "capability_advertised": false,
+    "evidence": [
+      {
+        "id": "realtime_pcm",
+        "status": "failed",
+        "kind": "real_hardware",
+        "source": "docs/evidence/cosyvoice3-realtime-m2-max-2026-07-14.json",
+        "source_sha256": "098cbb673ce63cf7a0638661a12e0aa5043806ddca7c5ef2a1e7273d480bbeb9",
+        "runtime_version": "mlx-audio-plus==0.1.8",
+        "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+        "reason": "First playable chunk was 1987.733 ms, RTF was 1.23627, and slow/fast have no safe implementation."
+      },
+      {
+        "id": "npm",
+        "status": "not_run",
+        "kind": "real_environment",
+        "source": "docs/evidence/cosyvoice3-realtime-m2-max-2026-07-14.json",
+        "blocked_by": "realtime_pcm",
+        "reason": "No real Nginx Proxy Manager HTTPS route was available and the upstream realtime PCM gate had already failed."
+      },
+      {
+        "id": "stability_30m",
+        "status": "not_run",
+        "kind": "real_hardware",
+        "source": "docs/evidence/cosyvoice3-realtime-m2-max-2026-07-14.json",
+        "blocked_by": "realtime_pcm",
+        "reason": "The latency, RTF and speed prerequisites failed, so a 30-minute production qualification run was not meaningful."
+      },
+      {
+        "id": "shared_asr_tts",
+        "status": "not_run",
+        "kind": "real_hardware",
+        "source": "docs/evidence/cosyvoice3-realtime-m2-max-2026-07-14.json",
+        "blocked_by": "realtime_pcm",
+        "reason": "The realtime TTS prerequisite failed before shared ASR/TTS load qualification."
+      }
+    ]
+  },
+  "lifecycle_checks": [
+    {
+      "id": "temporary_and_orphan_cleanup",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_atomic_operations.py",
+        "tests/test_file_relay.py",
+        "tests/test_realtime_asr.py",
+        "tests/test_voice_profiles.py",
+        "tests/test_voice_studio.py"
+      ]
+    },
+    {
+      "id": "authorization_and_owner_isolation",
+      "status": "passed",
+      "kind": "automated",
+      "sources": [
+        "tests/test_access_control_api.py",
+        "tests/test_voice_profiles.py",
+        "tests/test_voice_studio.py",
+        "tests/test_admin_diagnostics.py"
+      ]
+    },
+    {
+      "id": "generation_deletion_audit",
+      "status": "passed",
+      "kind": "automated",
+      "source": "tests/test_voice_studio.py"
+    }
+  ],
+  "public_redacted": true
+}

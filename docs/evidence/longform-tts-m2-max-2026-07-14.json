@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "generated_at": "redacted",
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_gib": 32,
+    "model_identifier": "redacted",
+    "macos": "redacted"
+  },
+  "model": {
+    "id": "mlx-community/Fun-CosyVoice3-0.5B-2512-fp16",
+    "revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9"
+  },
+  "runtime": {
+    "name": "mlx-audio-plus",
+    "version": "0.1.8"
+  },
+  "reference": {
+    "kind": "qwen_voice_design_synthetic",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "duration_seconds": 9.76,
+    "sample_rate": 24000,
+    "channels": 1
+  },
+  "scenarios": [
+    {
+      "id": "short",
+      "passed": true,
+      "seed": 7100,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 17.72,
+        "generation_seconds": 10.31163441700005,
+        "rtf": 0.5819206781602737,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    },
+    {
+      "id": "long_5m",
+      "passed": true,
+      "segment_count": 17,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 332.32,
+        "generation_seconds": 179.8009993319995,
+        "rtf": 0.5410477832571001,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    },
+    {
+      "id": "restart_resume",
+      "passed": true,
+      "completed_segments_skipped": 8,
+      "first_new_segment": 8,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 19.44,
+        "generation_seconds": 12.152700459000016,
+        "rtf": 0.6251389125000008,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    },
+    {
+      "id": "segment_regeneration",
+      "passed": true,
+      "segment_index": 6,
+      "old_seed": 7106,
+      "new_seed": 17106,
+      "old_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 19.72,
+        "generation_seconds": 13.2571777080002,
+        "rtf": 0.6722706748478803,
+        "sample_rate": 24000,
+        "channels": 1
+      }
+    }
+  ],
+  "lifecycle": {
+    "temporary_cleanup": true,
+    "orphan_cleanup": true,
+    "audit_recorded": true
+  },
+  "public_redacted": true
+}

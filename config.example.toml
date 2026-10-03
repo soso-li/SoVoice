@@ -1,0 +1,146 @@
+workspace_dir = "jobs"
+
+[download]
+provider = "auto"
+
+[download.providers.ytdlp]
+format = "worstaudio[language_preference>0]/worstaudio/bestaudio"
+retries = 3
+extractor_retries = 3
+# proxy = "" disables inherited proxy settings for yt-dlp when needed.
+extractor_args = ""
+remote_components = ""
+cookies_env = "YTDLP_COOKIES"
+cookies_from_browser = ""
+impersonate = ""
+po_token_env = "YTDLP_PO_TOKEN"
+
+[asr]
+backend = "mlx_audio"
+
+[asr.mlx_audio]
+model = "mlx-community/Qwen3-ASR-1.7B-4bit"
+forced_aligner = "mlx-community/Qwen3-ForcedAligner-0.6B-bf16"
+language = "auto"
+output_format = "srt"
+max_tokens = 8192
+
+[asr.strategy]
+mode = "silero_vad"
+max_chunk_sec = 60
+parallel_chunks = 1
+silero_threshold = 0.5
+silero_min_speech_duration_ms = 250
+silero_min_silence_duration_ms = 500
+silero_speech_pad_ms = 30
+silero_max_gap_sec = 3.0
+
+
+[asr.quality]
+enabled = true
+strict = true
+retry_attempts = 1
+max_same_char_run = 24
+max_repeated_unit_repeats = 12
+max_chars_per_sec = 12.0
+save_debug_artifacts = true
+
+[context]
+max_chars = 160000
+over_threshold_chunk_chars = 12000
+overlap_chars = 800
+
+[segmentation]
+enabled = true
+length_limits_enabled = false
+min_chars = 12
+max_chars = 160
+padding_enabled = true
+pad_start_sec = 0.2
+pad_end_sec = 0.2
+
+[gateway]
+api_token_env = "SOVOICE_API_TOKEN"
+# Exact HTTPS origin when a trusted proxy strips its external port from Host.
+# Example: "https://hub.example.com:8443". Empty keeps strict Origin/Host matching.
+public_origin = ""
+# Only these direct peers may provide X-Forwarded-For / X-Forwarded-Proto.
+trusted_proxies = ["127.0.0.1/32", "::1/128"]
+# Set true after disabling proxy buffering for streaming routes in Nginx Proxy Manager.
+realtime_proxy_buffering_disabled = false
+
+[worker]
+# all_in_one starts a local Worker that still uses Hub leases; hub waits for remote Workers.
+mode = "all_in_one"
+worker_id = "local-worker"
+
+[secrets]
+# Hub-only API credentials use environment variables first, then this 0600 file.
+backend = "file"
+file = "~/.config/sovoice/secrets.toml"
+
+[offline_tts]
+# Keep empty until the real M2 Max hardware and quality gate report passes.
+gate_report = ""
+
+[realtime_tts]
+# Keep empty until one real report passes every M2 Max, NPM, load, and stability gate.
+gate_report = ""
+
+[analysis]
+[analysis.automation]
+# New installations do not create retelling summaries automatically.
+retelling_enabled = false
+
+[analysis.classification]
+platform = "local_api"
+provider = ""
+model = ""
+
+[analysis.summary]
+platform = "local_api"
+provider = ""
+model = ""
+
+# External and local HTTP analysis engines use the same OpenAI-compatible
+# text-only contract. API keys entered in the web UI are stored in the Hub's
+# 0600 credential file; this file only receives an api_key_secret_ref.
+# [analysis.providers.example_external]
+# kind = "openai_compatible"
+# endpoint = "https://api.example.com/v1/chat/completions"
+# api_key_secret_ref is managed by SoVoice; do not edit it manually.
+# Environment variables take precedence over the credential file.
+# api_key_env = "SOVOICE_EXAMPLE_KEY"
+# models = ["example-model"]
+# text_egress = true
+
+# [analysis.providers.example_local]
+# kind = "openai_compatible"
+# endpoint = "http://127.0.0.1:11434/v1/chat/completions"
+# models = ["local-model"]
+# text_egress = false
+
+[watchlater]
+enabled = false
+ttl_minutes = 15
+max_new_items_per_refresh = 20
+
+[watchlater.youtube]
+enabled = false
+playlist_url = "https://www.youtube.com/playlist?list=WL"
+
+[watchlater.youtube.filters]
+since = ""
+
+[watchlater.bilibili]
+enabled = false
+# Self-hosted RSSHub route, e.g. http://127.0.0.1:1200/bilibili/watchlater/123456
+feed_url = ""
+
+[watchlater.bilibili.filters]
+since = ""
+
+[subscriptions]
+# Self-hosted RSSHub base used to derive Bilibili creator feeds.
+rsshub_base_url = "http://127.0.0.1:1200"
+max_queued_items_per_subscription = 20

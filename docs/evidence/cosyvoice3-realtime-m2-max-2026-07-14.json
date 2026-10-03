@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "worker_id": "public-example-worker",
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_gib": 32,
+    "macos": "redacted"
+  },
+  "runtime": {
+    "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+    "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+    "runtime_version": "mlx-audio-plus==0.1.8",
+    "dependency_lock_verified": true,
+    "dependency_lock_sha256": "b26dfa2d9368dc7520c2f2117e83f24412e3615546393c5f2bc64a2a165ff8d3"
+  },
+  "streaming": {
+    "low_level_method": "generate_tokens+tokens_to_mel+mel_to_audio",
+    "playable_chunk_count": 3,
+    "first_chunk_ms": [
+      1987.7330830786377
+    ],
+    "rtf": [
+      1.2362709158851701
+    ],
+    "hot_run": {
+      "text": "你好，这是实时语音流式生成测试。",
+      "reference_kind": "qwen_voice_design_synthetic",
+      "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "chunk_bytes": [
+        48000,
+        96000,
+        49920
+      ],
+      "elapsed_seconds": 4.994534500176087,
+      "audio_seconds": 4.04
+    },
+    "result": "failed: first chunk exceeded 800 ms and RTF exceeded 1"
+  },
+  "speed_presets": {
+    "slow": {
+      "multiplier": 0.9,
+      "streaming_verified": false,
+      "first_chunk_ms": null,
+      "rtf_p95": null,
+      "blocker": "Pinned CosyVoice low-level streaming has no safe speed control."
+    },
+    "normal": {
+      "multiplier": 1.0,
+      "streaming_verified": true,
+      "first_chunk_ms": 1987.7330830786377,
+      "rtf_p95": 1.2362709158851701
+    },
+    "fast": {
+      "multiplier": 1.1,
+      "streaming_verified": false,
+      "first_chunk_ms": null,
+      "rtf_p95": null,
+      "blocker": "Pinned CosyVoice low-level streaming has no safe speed control."
+    }
+  },
+  "stability": {
+    "duration_seconds": 0,
+    "crashes": null,
+    "slot_leaks": null,
+    "unbounded_memory_growth": null
+  },
+  "npm_https": {
+    "url": null,
+    "proxy_buffering": null,
+    "playable_chunk_count": null,
+    "disconnect_canceled": null,
+    "blocker": "No real Nginx Proxy Manager HTTPS URL, route, or authentication was available in the repository or environment."
+  },
+  "offline_checkpoint_load": {},
+  "concurrent_asr_tts": {},
+  "fallbacks": {
+    "qwen_base": false,
+    "dots_tts": false,
+    "whole_response": false,
+    "offline_generation": false
+  },
+  "status": "failed_closed",
+  "public_redacted": true
+}

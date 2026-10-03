@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1e1f24" media="(prefers-color-scheme: dark)" />
+    <title>语音工作室 · SoVoice</title>
+    <link rel="stylesheet" href="/static/fonts/fonts.ba6921b356.css" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="voice-studio-body" data-page="desktop">
+    <a class="skip-link" href="#voice-studio-main">跳到主要内容</a>
+    <div class="home-shell">
+      <!-- The same rail as the library, so the studio reads as part of one app. -->
+      <aside class="left-rail">
+        <div class="rail-brand" aria-label="SoVoice">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M16 2a6 6 0 0 0-6 6v7a6 6 0 0 0 12 0V8a6 6 0 0 0-6-6Z"></path>
+              <path class="brand-mark-cut" d="M10 8h3M10 11h3M19 8h3M19 11h3"></path>
+              <path class="brand-mark-stroke" d="M6.5 12v3.5a9.5 9.5 0 0 0 19 0V12"></path>
+              <path d="m15.5 22-2.5 6h4l-1 4 7-8h-4l1.5-2Z"></path>
+            </svg>
+          </span>
+        </div>
+        <nav class="rail-nav" aria-label="主要导航">
+          <div class="rail-top-actions">
+            <a href="/" class="rail-main-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"></path></svg>
+              <span>资料库</span>
+            </a>
+            <a href="/?page=rss" class="rail-nav-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H5zM19 4h-4a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h5z"></path></svg>
+              <span>订阅</span>
+            </a>
+            <a href="/voice-studio" class="rail-nav-item active" aria-current="page">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"></path></svg>
+              <span>语音</span>
+            </a>
+          </div>
+          <a href="/?page=settings" class="rail-nav-item rail-settings-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-2-1.2L14 3h-4l-.4 2.6a7 7 0 0 0-2 1.2l-2.5-1-2 3.4 2 1.6a7 7 0 0 0 0 2.4l-2 1.6 2 3.4 2.5-1a7 7 0 0 0 2 1.2L10 21h4l.4-2.6a7 7 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.2-.8.2-1.2z"></path></svg>
+            <span>设置</span>
+          </a>
+        </nav>
+      </aside>
+    <main id="voice-studio-main" class="voice-studio-main">
+      <header class="voice-studio-intro">
+        <div>
+          <h1>语音工作室</h1>
+          <p>设计或创建音色档案，再生成高质量短音频。</p>
+        </div>
+      </header>
+      <section class="settings-section" aria-labelledby="voice-design-title">
+        <h2 id="voice-design-title">AI 音色设计</h2>
+        <p>描述抽象音色特征，系统会按顺序生成三个候选；试听后为选中的候选命名并建立正式音色。</p>
+        <form id="voice-design-form" class="voice-form-grid">
+          <label for="voice-design-description">音色描述</label>
+          <textarea name="voice-design-description" id="voice-design-description" rows="3" autocomplete="off" required></textarea>
+          <label for="voice-design-tags">标签（以逗号分隔）</label>
+          <input name="voice-design-tags" id="voice-design-tags" autocomplete="off" placeholder="例如：温暖、清晰、沉稳…" />
+          <label for="voice-design-language">试听语言</label>
+          <select autocomplete="off" name="voice-design-language" id="voice-design-language">
+            <option value="zh">中文</option>
+            <option value="en">英文</option>
+            <option value="mixed">中英混排</option>
+          </select>
+          <label for="voice-design-preview-text">固定试听文本（留空使用系统默认）</label>
+          <textarea name="voice-design-preview-text" id="voice-design-preview-text" rows="2" autocomplete="off"></textarea>
+          <button type="submit" class="action-btn primary">生成三个候选</button>
+          <p id="voice-design-status" role="status"></p>
+        </form>
+        <div id="voice-design-batches"></div>
+      </section>
+      <section id="authorized-cloning" class="settings-section" aria-labelledby="authorized-cloning-title">
+        <h2 id="authorized-cloning-title">有授权证据的音色克隆</h2>
+        <p>先记录声音所有者、权利依据和用途，再从已确认的目标说话人素材建立音色档案。</p>
+        <form id="voice-clone-form" class="voice-form-grid">
+          <label for="voice-clone-owner">声音所有者</label>
+          <input name="voice-clone-owner" id="voice-clone-owner" autocomplete="off" required />
+          <label for="voice-clone-subject-kind">授权主体</label>
+          <select autocomplete="off" name="voice-clone-subject-kind" id="voice-clone-subject-kind">
+            <option value="self">自己的声音（自行声明）</option>
+            <option value="third_party">他人的声音（需要授权证据）</option>
+          </select>
+          <label for="voice-clone-rights-basis">权利依据</label>
+          <input name="voice-clone-rights-basis" id="voice-clone-rights-basis" autocomplete="off" required placeholder="例如：本人声明、书面授权" />
+          <label for="voice-clone-purpose">用途</label>
+          <select autocomplete="off" name="voice-clone-purpose" id="voice-clone-purpose" required>
+            <option value="narration">旁白</option>
+          </select>
+          <label for="voice-clone-expires-at">授权有效期</label>
+          <input name="voice-clone-expires-at" id="voice-clone-expires-at" type="date" autocomplete="off" required />
+          <label for="voice-clone-evidence-kind" hidden>授权证据类型</label>
+          <select autocomplete="off" name="voice-clone-evidence-kind" id="voice-clone-evidence-kind" hidden>
+            <option value="license_url">许可链接</option>
+            <option value="authorization_file">授权文件</option>
+            <option value="consent_recording">包含同意内容的录音</option>
+          </select>
+          <label for="voice-clone-evidence-url" hidden>许可链接</label>
+          <input name="voice-clone-evidence-url" id="voice-clone-evidence-url" type="url" autocomplete="off" hidden />
+          <label for="voice-clone-evidence-file" hidden>授权文件或同意录音</label>
+          <input name="voice-clone-evidence-file" id="voice-clone-evidence-file" type="file" hidden />
+          <label for="voice-clone-display-name">音色显示名称</label>
+          <input name="voice-clone-display-name" id="voice-clone-display-name" autocomplete="off" required />
+          <label for="voice-clone-source-type">参考素材来源</label>
+          <select autocomplete="off" name="voice-clone-source-type" id="voice-clone-source-type">
+            <option value="media_inbox">资料库条目</option>
+            <option value="subscription_video">订阅视频</option>
+            <option value="worker_local">处理节点本地原文件</option>
+            <option value="download_url">任意可下载网络链接</option>
+          </select>
+          <label id="voice-clone-source-value-label" for="voice-clone-source-value">媒体条目 ID</label>
+          <input name="voice-clone-source-value" id="voice-clone-source-value" autocomplete="off" required aria-describedby="voice-clone-source-help" />
+          <p id="voice-clone-source-help">媒体条目 ID 可在资料库详情的“处理信息”中复制。</p>
+          <p>建立授权后，处理节点会自动识别说话人并生成试听候选；你只需试听并点击确认目标说话人。</p>
+          <button type="submit" class="action-btn primary">建立授权并分析说话人</button>
+          <p id="voice-clone-status" role="status"></p>
+        </form>
+      </section>
+      <section id="voice-speaker-selection-section" class="settings-section" aria-labelledby="voice-speaker-selection-title" hidden>
+        <h2 id="voice-speaker-selection-title">待确认的目标说话人</h2>
+        <div id="voice-speaker-selections"><p>暂无待确认素材</p></div>
+      </section>
+      <section class="settings-section" aria-labelledby="voice-profiles-title">
+        <h2 id="voice-profiles-title">音色档案</h2>
+        <p id="voice-profile-empty">暂无音色档案。请先设计音色或创建有授权证据的音色。</p>
+        <div id="voice-profile-delete-controls" class="voice-form-grid" hidden>
+          <label for="voice-profile-delete-target">选择要删除的音色档案</label>
+          <select autocomplete="off" name="voice-profile-delete-target" id="voice-profile-delete-target"></select>
+          <label class="settings-check" for="voice-profile-delete-confirm">
+            <input name="voice-profile-delete-confirm" id="voice-profile-delete-confirm" type="checkbox" /> 我确认删除参考音频、提取片段、音色特征和缓存
+          </label>
+          <button id="voice-profile-delete" type="button" class="action-btn danger-action">删除音色档案</button>
+          <p id="voice-profile-status" role="status"></p>
+        </div>
+      </section>
+      <p id="voice-profile-required-empty" class="voice-empty-state">创建至少一个可用音色档案后，即可开始语音生成。</p>
+      <form id="voice-form" class="settings-section voice-form-grid" hidden>
+        <label for="voice-profile">音色档案</label>
+        <select autocomplete="off" name="voice-profile" id="voice-profile" required></select>
+        <label for="voice-text">原始文本</label>
+        <textarea name="voice-text" id="voice-text" rows="6" autocomplete="off" required></textarea>
+        <label for="voice-language-mode">朗读语言模式</label>
+        <select autocomplete="off" name="voice-language-mode" id="voice-language-mode"></select>
+        <label for="voice-style">演绎风格</label>
+        <select autocomplete="off" name="voice-style" id="voice-style"></select>
+        <label for="voice-custom-style" hidden>自定义演绎指令</label>
+        <textarea name="voice-custom-style" id="voice-custom-style" rows="3" autocomplete="off" hidden></textarea>
+        <label for="voice-speed">语速</label>
+        <select autocomplete="off" name="voice-speed" id="voice-speed"></select>
+        <button id="voice-preview" type="button" class="action-btn">预览朗读文本</button>
+        <section id="voice-preview-panel" hidden>
+          <label for="voice-spoken-text">朗读文本（确认后用于生成）</label>
+          <textarea name="voice-spoken-text" id="voice-spoken-text" rows="6" autocomplete="off"></textarea>
+          <p id="voice-language-result"></p>
+          <ul id="voice-normalization-warnings" hidden></ul>
+          <button id="voice-generate" type="submit" class="action-btn primary">确认并生成 WAV</button>
+        </section>
+        <p id="voice-status" role="status"></p>
+      </form>
+      <section class="settings-section" aria-labelledby="voice-dictionary-title">
+        <h2 id="voice-dictionary-title">个人发音词典</h2>
+        <p>填写书面形式和实际读法；语言留空表示对所有语言生效。仅在明确保存时更新。</p>
+        <div id="voice-dictionary-list" class="voice-dictionary-list"></div>
+        <button id="voice-dictionary-add" type="button" class="ghost-btn">添加词条</button>
+        <textarea name="voice-dictionary-entries" id="voice-dictionary-entries" rows="8" autocomplete="off" hidden aria-hidden="true"></textarea>
+        <button id="voice-dictionary-save" type="button" class="action-btn">保存发音词典</button>
+        <p id="voice-dictionary-status" role="status"></p>
+      </section>
+      <section class="voice-generation-history">
+        <h2>生成记录</h2>
+        <div id="voice-generations"></div>
+        <section id="voice-generation-actions" class="settings-section" hidden>
+          <label for="voice-action-generation">操作生成记录</label>
+          <select autocomplete="off" name="voice-action-generation" id="voice-action-generation"></select>
+          <label for="voice-export-format">导出格式</label>
+          <select autocomplete="off" name="voice-export-format" id="voice-export-format">
+            <option value="wav">WAV</option>
+            <option value="flac">FLAC</option>
+            <option value="mp3">MP3</option>
+          </select>
+          <label for="voice-export-sample-rate">派生采样率（留空保持原生采样率）</label>
+          <input name="voice-export-sample-rate" id="voice-export-sample-rate" type="number" min="8000" max="96000" inputmode="numeric" autocomplete="off" placeholder="例如：24000…" />
+          <button id="voice-export" type="button" class="action-btn">创建并下载派生文件</button>
+          <label for="voice-delete-confirm">
+            <input name="voice-delete-confirm" id="voice-delete-confirm" type="checkbox" /> 我确认删除文本、业务元数据、母文件及全部派生文件
+          </label>
+          <button id="voice-delete" type="button" class="action-btn">删除生成记录</button>
+        </section>
+      </section>
+    </main>
+    </div>
+    <nav id="voice-mobile-nav" class="mobile-tab-bar" aria-label="移动端主要导航">
+      <a href="/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"></path></svg>
+        <span>资料库</span>
+      </a>
+      <a href="/?page=rss">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H5zM19 4h-4a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h5z"></path></svg>
+        <span>订阅</span>
+      </a>
+      <a class="active" href="/voice-studio" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"></path></svg>
+        <span>语音</span>
+      </a>
+    </nav>
+    <script src="/static/voice-studio.js"></script>
+  </body>
+</html>

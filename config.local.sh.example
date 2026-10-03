@@ -1,0 +1,9 @@
+# Optional local launch overrides. Copy to config.local.sh; the local file is ignored.
+# The safe public default is loopback-only access.
+SOVOICE_HOST=127.0.0.1
+SOVOICE_PORT=8765
+SOVOICE_PROFILE=mlx_audio_4bit_bf16
+
+# Temporary private-LAN HTTP access is intentionally opt-in.
+# SOVOICE_HOST=0.0.0.0
+# SOVOICE_ALLOW_INSECURE_LAN=1

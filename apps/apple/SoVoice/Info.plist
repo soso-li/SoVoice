@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key><string>SoVoice</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleName</key><string>SoVoice</string>
+	<key>CFBundlePackageType</key><string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSCameraUsageDescription</key><string>扫描你自己的 SoVoice 连接二维码。</string>
+	<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLSchemes</key><array><string>io.github.soso-li.sovoice</string></array><key>CFBundleURLName</key><string>SoVoice Device Connection</string></dict></array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Fonts/SourceHanSansCN-Bold.otf</string>
+		<string>Fonts/SourceHanSansCN-Regular.otf</string>
+		<string>Fonts/SourceHanSerifCN-Bold.otf</string>
+		<string>Fonts/SourceHanSerifCN-Regular.otf</string>
+		<string>Fonts/SourceSans3-Bold.otf</string>
+		<string>Fonts/SourceSans3-BoldIt.otf</string>
+		<string>Fonts/SourceSans3-It.otf</string>
+		<string>Fonts/SourceSans3-Regular.otf</string>
+		<string>Fonts/SourceSerif4-Bold.otf</string>
+		<string>Fonts/SourceSerif4-BoldIt.otf</string>
+		<string>Fonts/SourceSerif4-It.otf</string>
+		<string>Fonts/SourceSerif4-Regular.otf</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key><true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key><false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array><dict><key>UISceneConfigurationName</key><string>Default Configuration</string><key>UISceneDelegateClassName</key><string>$(PRODUCT_MODULE_NAME).SceneDelegate</string></dict></array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key><true/>
+	<key>UILaunchScreen</key><dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+</dict>
+</plist>

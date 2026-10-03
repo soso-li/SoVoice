@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f8fb" />
+    <title>SoVoice 设置</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#settings-main">跳到主内容</a>
+    <main id="settings-main" class="settings-shell">
+      <header class="settings-header">
+        <h1>SoVoice 设置</h1>
+        <p>配置本地 SoVoice 服务地址、复制格式和提示词模板。</p>
+      </header>
+
+      <form id="settings-form" class="settings-form">
+        <label>
+          SoVoice 服务地址
+          <input name="backend-url" id="backend-url" type="url" autocomplete="off" spellcheck="false" />
+        </label>
+
+        <label>
+          默认复制格式
+          <select autocomplete="off" name="copy-format" id="copy-format">
+            <option value="md">提示词 + MD</option>
+            <option value="txt">提示词 + TXT</option>
+            <option value="srt">提示词 + SRT</option>
+          </select>
+        </label>
+
+        <section class="prompt-editor">
+          <label>
+            提示词预设
+            <select autocomplete="off" name="prompt-preset-select" id="prompt-preset-select"></select>
+          </label>
+          <label>
+            名称
+            <input name="prompt-preset-name" id="prompt-preset-name" type="text" autocomplete="off" spellcheck="false" readonly />
+          </label>
+          <label>
+            内容（只读）
+            <textarea autocomplete="off" name="prompt-preset" id="prompt-preset" rows="14" spellcheck="false" readonly></textarea>
+          </label>
+        </section>
+
+        <div class="actions">
+          <button type="submit" class="primary">保存</button>
+          <button type="button" id="reset-defaults">恢复默认</button>
+          <button type="button" id="test-connection">测试连接</button>
+        </div>
+
+        <p id="status" class="status" role="status" aria-live="polite">准备就绪。</p>
+      </form>
+    </main>
+
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>

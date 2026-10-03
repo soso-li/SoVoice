@@ -1,0 +1,262 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000227 = {isa = PBXBuildFile; fileRef = A00000000000000000000127; };
+		A00000000000000000000226 = {isa = PBXBuildFile; fileRef = A00000000000000000000126; };
+		B00000000000000000000201 = {isa = PBXBuildFile; fileRef = B00000000000000000000101; };
+		B00000000000000000000202 = {isa = PBXBuildFile; fileRef = B00000000000000000000102; };
+		D00000000000000000000227 = {isa = PBXBuildFile; fileRef = D00000000000000000000127; };
+		D00000000000000000000226 = {isa = PBXBuildFile; fileRef = D00000000000000000000126; };
+		A00000000000000000000225 = {isa = PBXBuildFile; fileRef = A00000000000000000000125; };
+		A00000000000000000000220 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000120; };
+		A00000000000000000000221 /* InboxStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000121; };
+		A00000000000000000000222 /* MediaCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000122; };
+		A00000000000000000000223 /* MediaDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000123; };
+		A00000000000000000000224 /* InboxWorkspaceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000124; };
+		A00000000000000000000210 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000110 /* AppDelegate.swift */; };
+		A00000000000000000000211 /* SoVoiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000113 /* SoVoiceTests.swift */; };
+		A00000000000000000000212 /* SoVoiceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000114 /* SoVoiceUITests.swift */; };
+		A00000000000000000000213 /* HubClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000115 /* HubClient.swift */; };
+		A00000000000000000000214 /* InboxViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000116 /* InboxViewController.swift */; };
+		C00000000000000000000201 = {isa = PBXBuildFile; fileRef = C00000000000000000000101; };
+		C00000000000000000000202 = {isa = PBXBuildFile; fileRef = C00000000000000000000102; };
+		C00000000000000000000203 = {isa = PBXBuildFile; fileRef = C00000000000000000000103; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000700 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000010;
+			remoteInfo = SoVoice;
+		};
+		A00000000000000000000701 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000010;
+			remoteInfo = SoVoice;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000127 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourcePlayerView.swift; sourceTree = "<group>"; };
+		A00000000000000000000126 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaImportViewController.swift; sourceTree = "<group>"; };
+		B00000000000000000000101 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		B00000000000000000000102 = {isa = PBXFileReference; lastKnownFileType = folder; path = Fonts; sourceTree = "<group>"; };
+		D00000000000000000000127 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInvitation.swift; sourceTree = "<group>"; };
+		D00000000000000000000126 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceContentView.swift; sourceTree = "<group>"; };
+		A00000000000000000000125 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxFixture.swift; sourceTree = "<group>"; };
+		A00000000000000000000120 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		A00000000000000000000121 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000122 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaCardCell.swift; sourceTree = "<group>"; };
+		A00000000000000000000123 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaDetailViewController.swift; sourceTree = "<group>"; };
+		A00000000000000000000124 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxWorkspaceViewController.swift; sourceTree = "<group>"; };
+		A00000000000000000000100 /* SoVoice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoVoice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000101 /* SoVoiceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoVoiceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000102 /* SoVoiceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoVoiceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000110 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A00000000000000000000111 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000112 /* SoVoice.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SoVoice.entitlements; sourceTree = "<group>"; };
+		A00000000000000000000113 /* SoVoiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoVoiceTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000114 /* SoVoiceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoVoiceUITests.swift; sourceTree = "<group>"; };
+		A00000000000000000000115 /* HubClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HubClient.swift; sourceTree = "<group>"; };
+		A00000000000000000000116 /* InboxViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxViewController.swift; sourceTree = "<group>"; };
+		C00000000000000000000101 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SummaryContentView.swift"; sourceTree = "<group>"; };
+		C00000000000000000000102 = {isa = PBXFileReference; lastKnownFileType = text.html; path = "summary.html"; sourceTree = "<group>"; };
+		C00000000000000000000103 = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "../../src/sovoice/web/static/summary-markdown.js"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000330 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000331 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000332 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A00000000000000000000009 = {isa = PBXGroup; children = (A00000000000000000000127); path = Playback; sourceTree = "<group>"; };
+		A00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* SoVoice */,
+				A00000000000000000000006 /* SoVoiceTests */,
+				A00000000000000000000007 /* SoVoiceUITests */,
+				A00000000000000000000008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000002 /* SoVoice */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000003 /* App */,
+				A00000000000000000000004 /* Client */,
+				A00000000000000000000005 /* Inbox */,
+				B00000000000000000000102 /* Fonts */,
+				A00000000000000000000009 /* Playback */,
+				A00000000000000000000111 /* Info.plist */,
+				A00000000000000000000112 /* SoVoice.entitlements */,
+			);
+			path = SoVoice;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (A00000000000000000000110 /* AppDelegate.swift */, B00000000000000000000101);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* Client */ = {isa = PBXGroup; children = (D00000000000000000000127, A00000000000000000000115 /* HubClient.swift */, A00000000000000000000120); path = Client; sourceTree = "<group>"; };
+		A00000000000000000000005 /* Inbox */ = {isa = PBXGroup; children = (A00000000000000000000126, C00000000000000000000103, C00000000000000000000102, C00000000000000000000101, A00000000000000000000116 /* InboxViewController.swift */, A00000000000000000000121, A00000000000000000000122, A00000000000000000000123, A00000000000000000000124, A00000000000000000000125, D00000000000000000000126); path = Inbox; sourceTree = "<group>"; };
+		A00000000000000000000006 /* SoVoiceTests */ = {
+			isa = PBXGroup;
+			children = (A00000000000000000000113 /* SoVoiceTests.swift */);
+			path = SoVoiceTests;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000007 /* SoVoiceUITests */ = {
+			isa = PBXGroup;
+			children = (A00000000000000000000114 /* SoVoiceUITests.swift */);
+			path = SoVoiceUITests;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000100 /* SoVoice.app */,
+				A00000000000000000000101 /* SoVoiceTests.xctest */,
+				A00000000000000000000102 /* SoVoiceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000010 /* SoVoice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000601;
+			buildPhases = (A00000000000000000000310, A00000000000000000000330, A00000000000000000000320);
+			buildRules = ();
+			dependencies = ();
+			name = SoVoice;
+			productName = SoVoice;
+			productReference = A00000000000000000000100 /* SoVoice.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000011 /* SoVoiceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000602;
+			buildPhases = (A00000000000000000000311, A00000000000000000000331, A00000000000000000000321);
+			buildRules = ();
+			dependencies = (A00000000000000000000710 /* PBXTargetDependency */);
+			name = SoVoiceTests;
+			productName = SoVoiceTests;
+			productReference = A00000000000000000000101 /* SoVoiceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A00000000000000000000012 /* SoVoiceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000603;
+			buildPhases = (A00000000000000000000312, A00000000000000000000332, A00000000000000000000322);
+			buildRules = ();
+			dependencies = (A00000000000000000000711 /* PBXTargetDependency */);
+			name = SoVoiceUITests;
+			productName = SoVoiceUITests;
+			productReference = A00000000000000000000102 /* SoVoiceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A00000000000000000000010 = {CreatedOnToolsVersion = 27.0;};
+					A00000000000000000000011 = {CreatedOnToolsVersion = 27.0; TestTargetID = A00000000000000000000010;};
+					A00000000000000000000012 = {CreatedOnToolsVersion = 27.0; TestTargetID = A00000000000000000000010;};
+				};
+			};
+			buildConfigurationList = A00000000000000000000600;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, "zh-Hans");
+			mainGroup = A00000000000000000000001;
+			productRefGroup = A00000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A00000000000000000000010, A00000000000000000000011, A00000000000000000000012);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000320 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (C00000000000000000000203, C00000000000000000000202, B00000000000000000000202); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000321 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000322 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000310 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000227, A00000000000000000000226, C00000000000000000000201, B00000000000000000000201, A00000000000000000000210 /* AppDelegate.swift in Sources */, A00000000000000000000213 /* HubClient.swift in Sources */, A00000000000000000000214 /* InboxViewController.swift in Sources */, A00000000000000000000220, A00000000000000000000221, A00000000000000000000222, A00000000000000000000223, A00000000000000000000224, A00000000000000000000225, D00000000000000000000226, D00000000000000000000227); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000311 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000211 /* SoVoiceTests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000312 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000212 /* SoVoiceUITests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00000000000000000000710 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000010; targetProxy = A00000000000000000000700; };
+		A00000000000000000000711 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A00000000000000000000010; targetProxy = A00000000000000000000701; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000500 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; name = Debug; };
+		A00000000000000000000501 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; ENABLE_USER_SCRIPT_SANDBOXING = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_NO_COMMON_BLOCKS = YES; SWIFT_COMPILATION_MODE = wholemodule;}; name = Release; };
+		A00000000000000000000510 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = SoVoice/SoVoice.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SoVoice/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2,6";
+			};
+			name = Debug;
+		};
+		A00000000000000000000511 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = SoVoice/SoVoice.entitlements; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = SoVoice/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 27.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MACOSX_DEPLOYMENT_TARGET = 27.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice"; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx"; SUPPORTS_MACCATALYST = YES; SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2,6";}; name = Release; };
+		A00000000000000000000520 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"); MACOSX_DEPLOYMENT_TARGET = 27.0; PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice.tests"; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx"; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoVoice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoVoice";}; name = Debug; };
+		A00000000000000000000521 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"); MACOSX_DEPLOYMENT_TARGET = 27.0; PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice.tests"; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx"; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoVoice.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SoVoice";}; name = Release; };
+		A00000000000000000000530 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"); MACOSX_DEPLOYMENT_TARGET = 27.0; PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice.uitests"; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx"; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = SoVoice;}; name = Debug; };
+		A00000000000000000000531 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks"); MACOSX_DEPLOYMENT_TARGET = 27.0; PRODUCT_BUNDLE_IDENTIFIER = "io.github.soso-li.sovoice.uitests"; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx"; SUPPORTS_MACCATALYST = YES; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = SoVoice;}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000600 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000500, A00000000000000000000501); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000601 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000510, A00000000000000000000511); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000602 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000520, A00000000000000000000521); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000603 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000530, A00000000000000000000531); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000000 /* Project object */;
+}

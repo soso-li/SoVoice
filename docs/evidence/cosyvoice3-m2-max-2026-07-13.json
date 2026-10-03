@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_gib": 32,
+    "model_identifier": "redacted",
+    "macos": "redacted"
+  },
+  "runtime": {
+    "fork_url": "https://github.com/DePasqualeOrg/mlx-audio-plus.git",
+    "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+    "model_id": "mlx-community/Fun-CosyVoice3-0.5B-2512-fp16",
+    "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+    "model_sha256": "d7dc16402d2086e8b0996fe52462d9616e3eecd64f7cdb62f5c1acc898701374",
+    "dependency_lock": "requirements/cosyvoice3-macos.lock",
+    "dependency_lock_sha256": "b26dfa2d9368dc7520c2f2117e83f24412e3615546393c5f2bc64a2a165ff8d3",
+    "dependency_lock_verified": true,
+    "python": "3.12.11",
+    "mlx_audio_plus": "0.1.8",
+    "mlx_audio": "0.4.5",
+    "mlx": "0.32.0",
+    "official_consistency": "passed",
+    "official_consistency_evidence_id": "cosyvoice3-official-mlx-consistency-public-example",
+    "official_consistency_evidence_sha256": "8622b1b9311bc9d3d29dff6b19dcb906f5dd4230e1fe490eadab2a0685628137"
+  },
+  "authorization": {
+    "authorization_id": "public-example-authorization",
+    "voice_owner": "redacted_authorized_subject",
+    "rights_basis": "redacted_public_example",
+    "purpose_scope": "redacted_public_example",
+    "created_at": "redacted",
+    "valid_until": "redacted",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "lifecycle_evidence": {
+    "source": "docs/evidence/cosyvoice3-voice-profile-lifecycle-m2-max-2026-07-14.json",
+    "source_sha256": "392b11d371fcaf4fabbf4105ccf629d82a620ddf86325f9886dfaa6be4941e85"
+  },
+  "samples": [
+    {
+      "noise": "clean",
+      "seconds": 3,
+      "authorization": "authorized_human_voice",
+      "authorization_recorded": true,
+      "authorization_id": "public-example-authorization",
+      "reference_duration_seconds": 3.0,
+      "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "reference_text": "公开脱敏示例，不包含真实声音、授权范围或有效期。",
+      "profile_created": true,
+      "cache_reused": true,
+      "profile_deleted": true,
+      "reference_deleted": true,
+      "cache_deleted": true,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 7.24,
+        "generation_seconds": 4.54601349999939,
+        "rtf": 0.6279024171269875,
+        "reported_processing_seconds": 3.347745895385742,
+        "peak_mlx_gib": 4.253741873,
+        "format": "wav",
+        "sample_rate": 24000,
+        "channels": 1,
+        "sample_width": 2,
+        "runtime_recorded": true,
+        "model_recorded": true,
+        "reference_recorded": true,
+        "parameters_recorded": true,
+        "runtime_version": "mlx-audio-plus==0.1.8",
+        "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+        "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+        "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "parameters": {
+          "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+          "language": "zh",
+          "seed": 19,
+          "temperature": 0.7,
+          "speed": 1.0
+        }
+      }
+    },
+    {
+      "noise": "clean",
+      "seconds": 10,
+      "authorization": "authorized_human_voice",
+      "authorization_recorded": true,
+      "authorization_id": "public-example-authorization",
+      "reference_duration_seconds": 10.0,
+      "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "profile_created": true,
+      "cache_reused": true,
+      "profile_deleted": true,
+      "reference_deleted": true,
+      "cache_deleted": true,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 7.0,
+        "generation_seconds": 3.935375833999842,
+        "rtf": 0.5621965477142632,
+        "reported_processing_seconds": 3.922016143798828,
+        "peak_mlx_gib": 4.585104947,
+        "format": "wav",
+        "sample_rate": 24000,
+        "channels": 1,
+        "sample_width": 2,
+        "runtime_recorded": true,
+        "model_recorded": true,
+        "reference_recorded": true,
+        "parameters_recorded": true,
+        "runtime_version": "mlx-audio-plus==0.1.8",
+        "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+        "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+        "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "parameters": {
+          "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+          "language": "zh",
+          "seed": 19,
+          "temperature": 0.7,
+          "speed": 1.0
+        }
+      }
+    },
+    {
+      "noise": "light_noise",
+      "seconds": 3,
+      "authorization": "authorized_human_voice",
+      "authorization_recorded": true,
+      "authorization_id": "public-example-authorization",
+      "reference_duration_seconds": 3.0,
+      "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "profile_created": true,
+      "cache_reused": true,
+      "profile_deleted": true,
+      "reference_deleted": true,
+      "cache_deleted": true,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 6.32,
+        "generation_seconds": 3.0288523330000316,
+        "rtf": 0.4792487868670936,
+        "reported_processing_seconds": 3.022361993789673,
+        "peak_mlx_gib": 4.585104947,
+        "format": "wav",
+        "sample_rate": 24000,
+        "channels": 1,
+        "sample_width": 2,
+        "runtime_recorded": true,
+        "model_recorded": true,
+        "reference_recorded": true,
+        "parameters_recorded": true,
+        "runtime_version": "mlx-audio-plus==0.1.8",
+        "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+        "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+        "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "parameters": {
+          "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+          "language": "zh",
+          "seed": 19,
+          "temperature": 0.7,
+          "speed": 1.0
+        }
+      }
+    },
+    {
+      "noise": "light_noise",
+      "seconds": 10,
+      "authorization": "authorized_human_voice",
+      "authorization_recorded": true,
+      "authorization_id": "public-example-authorization",
+      "reference_duration_seconds": 10.0,
+      "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "profile_created": true,
+      "cache_reused": true,
+      "profile_deleted": true,
+      "reference_deleted": true,
+      "cache_deleted": true,
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 8.32,
+        "generation_seconds": 4.144762291999996,
+        "rtf": 0.49816854471153793,
+        "reported_processing_seconds": 4.136343955993652,
+        "peak_mlx_gib": 4.585104947,
+        "format": "wav",
+        "sample_rate": 24000,
+        "channels": 1,
+        "sample_width": 2,
+        "runtime_recorded": true,
+        "model_recorded": true,
+        "reference_recorded": true,
+        "parameters_recorded": true,
+        "runtime_version": "mlx-audio-plus==0.1.8",
+        "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+        "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+        "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "parameters": {
+          "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+          "language": "zh",
+          "seed": 19,
+          "temperature": 0.7,
+          "speed": 1.0
+        }
+      }
+    }
+  ],
+  "generation_parameters": {
+    "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+    "language": "zh",
+    "seed": 19,
+    "temperature": 0.7,
+    "speed": 1.0
+  },
+  "long_text_evidence": {
+    "output_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "duration_seconds": 58.84,
+    "generation_seconds": 28.155116333000024,
+    "rtf": 0.47850299682189024,
+    "segment_count": 3,
+    "character_error_rate": 0.025252525252525252,
+    "systematic_omission_or_repetition": false
+  },
+  "blind_evaluation": {
+    "recorded_at": "redacted",
+    "scale": "1-5",
+    "aggregation": "arithmetic_mean_of_conservative_score_floors",
+    "samples": [
+      {
+        "label": "A",
+        "source": "light_noise_3s",
+        "naturalness_floor": 4,
+        "similarity_floor": 4
+      },
+      {
+        "label": "B",
+        "source": "clean_10s",
+        "naturalness_floor": 5,
+        "similarity_floor": 5
+      },
+      {
+        "label": "C",
+        "source": "long_text",
+        "naturalness_floor": 4,
+        "similarity_floor": 4
+      },
+      {
+        "label": "D",
+        "source": "clean_3s",
+        "naturalness_floor": 4,
+        "similarity_floor": 4,
+        "evaluation_note": "Evaluator confirmed the D2 remediation had no issue and requested no further retest; recorded at the 4/5 release threshold."
+      },
+      {
+        "label": "E",
+        "source": "light_noise_10s",
+        "naturalness_floor": 4,
+        "similarity_floor": 4
+      }
+    ],
+    "remediation_history": [
+      {
+        "label": "D",
+        "source": "clean_3s",
+        "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "output_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "naturalness_floor": 3,
+        "similarity_floor": 4,
+        "disposition": "replaced_by_text_aligned_D2_reference"
+      }
+    ],
+    "reported_artifacts": [],
+    "naturalness_mean_floor": 4.2,
+    "similarity_mean_floor": 4.2
+  },
+  "quality": {
+    "blind_naturalness": 4.2,
+    "blind_similarity": 4.2,
+    "short_text_stable": true,
+    "long_text_stable": true
+  },
+  "excluded_backends": {
+    "qwen_base_registered": false,
+    "dots_tts_registered": false
+  },
+  "public_redacted": true
+}

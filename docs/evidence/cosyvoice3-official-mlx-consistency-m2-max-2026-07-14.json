@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "evidence_id": "cosyvoice3-official-mlx-consistency-public-example",
+  "created_at": "redacted",
+  "status": "passed",
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_gib": 32
+  },
+  "official_runtime": {
+    "repository_url": "https://github.com/FunAudioLLM/CosyVoice",
+    "repository_commit": "074ca6dc9e80a2f424f1f74b48bdd7d3fea531cc",
+    "matcha_tts_commit": "dd9105b34bf2be2230f4aa1e4769fb586a3c824e",
+    "model_id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+    "model_revision": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
+    "python": "3.10.6",
+    "torch": "2.3.1",
+    "torchaudio": "2.3.1",
+    "device": "cpu",
+    "load_seconds": 21.532634625000355,
+    "generation_seconds": 29.53759162499955,
+    "rtf": 2.9419911977091187,
+    "max_rss_gib": 8.308380126953125,
+    "verified_files": {
+      "CosyVoice-BlankEN/model.safetensors": "130282af0dfa9fe5840737cc49a0d339d06075f83c5a315c3372c9a0740d0b96",
+      "campplus.onnx": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+      "flow.pt": "a6fab32a7825e5b0bc855ddd948f8db9370b0a786fbc249caa4595e95b608e4b",
+      "hift.pt": "b279d7641eb97ae55b3b540cfba4f953c26492a2df758328a89a4d007ab87a65",
+      "llm.pt": "69f43bd545131c30e98947fb360ea8b4dc9916d8e83dded7757c7ea4f5a24970",
+      "speech_tokenizer_v3.onnx": "23236a74175dbdda47afc66dbadd5bcb41303c467a57c261cb8539ad9db9208d"
+    }
+  },
+  "mlx_runtime": {
+    "fork_url": "https://github.com/DePasqualeOrg/mlx-audio-plus.git",
+    "fork_commit": "4c9ec6a8489e790b5ba8964ab1f1d63150476f9f",
+    "model_id": "mlx-community/Fun-CosyVoice3-0.5B-2512-fp16",
+    "model_revision": "18ccb7fbd7246e8cd3420d02f5dd28595cc0fcd9",
+    "mlx_audio_plus": "0.1.8"
+  },
+  "input": {
+    "authorization_id": "public-example-authorization",
+    "text": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+    "reference_text": "公开脱敏示例，不包含真实声音、授权范围或有效期。",
+    "reference_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "reference_duration_seconds": 10.0,
+    "seed": 19,
+    "speed": 1.0
+  },
+  "outputs": {
+    "official": {
+      "duration_seconds": 10.04,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "peak_absolute": 0.585296630859375,
+      "clipped_fraction": 0.0
+    },
+    "mlx": {
+      "duration_seconds": 7.0,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width": 2,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "content_verification": {
+    "asr_model_revision": "a8379a2e2f9e313c9292cdf1af4055ab56d50d55",
+    "official_transcript": "真实硬件门槛只接受完整证据，缺少任何一项都不会启用生产能力。",
+    "official_character_error_rate": 0.0,
+    "mlx_transcript": "真实硬件门槛，只接受完整证据，缺少任何一项都不会启用生产能力。",
+    "mlx_character_error_rate": 0.0
+  },
+  "speaker_verification": {
+    "public_redacted": true
+  },
+  "duration_ratio_mlx_to_official": "redacted",
+  "checks": {
+    "official_content_cer_at_most_0_10": true,
+    "mlx_content_cer_at_most_0_10": true,
+    "reference_to_official_at_least_0_80": true,
+    "reference_to_mlx_at_least_0_80": true,
+    "official_to_mlx_at_least_0_85": true,
+    "duration_ratio_between_0_50_and_1_50": true,
+    "both_pcm16_24khz_mono": true
+  },
+  "public_redacted": true
+}

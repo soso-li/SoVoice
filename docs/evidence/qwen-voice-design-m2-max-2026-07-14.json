@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "generated_at": "redacted",
+  "hardware": {
+    "chip": "Apple M2 Max",
+    "memory_gib": 32,
+    "model_identifier": "redacted",
+    "macos": "redacted"
+  },
+  "model": {
+    "id": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit",
+    "revision": "f90d617701d9f7f4ca499291e0b57f2b3c2fd2ee"
+  },
+  "runtime": {
+    "name": "mlx-audio",
+    "version": "0.4.5"
+  },
+  "candidates": [
+    {
+      "prompt_id": "warm_storyteller",
+      "prompt": "一位温暖、沉静的成年女性讲述者，语速稍慢，像在夜晚讲一个有吸引力的故事；咬字清晰，自然连贯，不过度表演。",
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 9.76,
+        "generation_seconds": 9.097959166999999,
+        "rtf": 0.9321679474385245,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      "lifecycle": {
+        "artifact_recorded": true,
+        "audit_recorded": true,
+        "cleanup_verified": true
+      }
+    },
+    {
+      "prompt_id": "neutral_news",
+      "prompt": "一位成年女性新闻播报者，音色中性可信，语速适中，停顿自然，表达清晰克制。",
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 7.04,
+        "generation_seconds": 3.9572602499999903,
+        "rtf": 0.5621108309659077,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      "lifecycle": {
+        "artifact_recorded": true,
+        "audit_recorded": true,
+        "cleanup_verified": true
+      }
+    },
+    {
+      "prompt_id": "expressive_character",
+      "prompt": "一位富有表现力的年轻女性角色，音色明亮亲切，带适度好奇和活力，节奏自然，不夸张。",
+      "output": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "duration_seconds": 7.2,
+        "generation_seconds": 4.269087291999995,
+        "rtf": 0.5929287905555548,
+        "sample_rate": 24000,
+        "channels": 1
+      },
+      "lifecycle": {
+        "artifact_recorded": true,
+        "audit_recorded": true,
+        "cleanup_verified": true
+      }
+    }
+  ],
+  "metrics": {
+    "blind_naturalness": 5,
+    "instruction_following": 5
+  },
+  "ratings": {
+    "recorded_at": "redacted",
+    "rater": "public-example-rater",
+    "scale": "1-5",
+    "candidates": {
+      "A": {
+        "prompt_id": "neutral_news",
+        "naturalness": 5,
+        "instruction_following": 5
+      },
+      "B": {
+        "prompt_id": "expressive_character",
+        "naturalness": 5,
+        "instruction_following": 5
+      },
+      "C": {
+        "prompt_id": "warm_storyteller",
+        "naturalness": 5,
+        "instruction_following": 5
+      }
+    }
+  },
+  "public_redacted": true
+}

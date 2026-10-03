@@ -1,0 +1,18 @@
+{
+  "name": "sovoice",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Chrome/Edge extension for sending video pages to local SoVoice media processing.",
+  "scripts": {
+    "test": "npm run test:extension",
+    "test:extension": "node tests/validate-extension.mjs && node tests/test-voice-studio-ui.mjs && node tests/test-realtime-recording.mjs",
+    "test:backend": ".venv/bin/python3 -m pytest -q",
+    "test:all": "npm run test:extension && npm run test:backend",
+    "test:beta": "scripts/beta-final-gate.sh"
+  },
+  "dependencies": {
+    "@ricky0123/vad-web": "0.0.30",
+    "onnxruntime-web": "1.27.0"
+  }
+}

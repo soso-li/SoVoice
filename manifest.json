@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Video Page Subtitle Assistant",
+  "version": "0.1.1",
+  "description": "Submit YouTube and Bilibili media to a local SoVoice Hub, then read prompt-ready transcripts.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "http://*/*",
+    "https://www.youtube.com/*",
+    "https://*.youtube.com/*",
+    "https://youtu.be/*",
+    "https://www.bilibili.com/*",
+    "https://*.bilibili.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://*.youtube.com/*",
+        "https://youtu.be/*",
+        "https://www.bilibili.com/*",
+        "https://*.bilibili.com/*"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "src/options.html",
+  "action": {
+    "default_title": "SoVoice"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "created_at": "redacted",
+  "external_authorization_id": "public-example-authorization",
+  "product_authorization_id": "public-example-product-authorization",
+  "profile_id": "public-example-profile",
+  "profile_audit_identity": "voice_public_example",
+  "profile_created": true,
+  "cache_reused": true,
+  "profile_deleted": true,
+  "reference_deleted": true,
+  "cache_deleted": true,
+  "usage_ids": [
+    "public-example-usage-1",
+    "public-example-usage-2"
+  ],
+  "ready_assets": [
+    {
+      "kind": "reference_audio",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_bytes": 0
+    },
+    {
+      "kind": "voice_feature",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_bytes": 0
+    },
+    {
+      "kind": "extracted_segment",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_bytes": 0
+    },
+    {
+      "kind": "profile_cache",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_bytes": 0
+    }
+  ],
+  "audit_events": [
+    "authorization_created",
+    "voice_profile_queued",
+    "voice_profile_leased",
+    "voice_profile_ready",
+    "voice_profile_usage_authorized",
+    "voice_profile_usage_authorized",
+    "voice_profile_delete_requested",
+    "voice_profile_deleted"
+  ],
+  "public_redacted": true
+}
